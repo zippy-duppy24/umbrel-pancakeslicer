@@ -23,11 +23,11 @@ App Store öffnen → **⋯** oben rechts → **Community App Stores** → `http
 - **Data:** projects, profiles and printers are stored in the app's data folder and survive restarts and updates. Uninstalling the app deletes them.
 - **Memory:** the container may use up to 8 GB of RAM, the upstream default.
 
-## Update to a new PancakeSlicer version
+## Updates
 
-1. In `pancake-slicer/docker-compose.yml`, change the image tag and digest. Get the digest with `docker buildx imagetools inspect zimengxiong/pancakeslicer:<version>`.
-2. In `pancake-slicer/umbrel-app.yml`, change `version` and fill in `releaseNotes`.
-3. Push. umbrelOS then offers the update.
+A [GitHub workflow](.github/workflows/update.yml) checks for a new stable PancakeSlicer release every six hours. It starts the new version in a test container and, if that works, publishes it here. umbrelOS then offers the update in the App Store.
+
+If the test fails, nothing is published and the previous version stays in place. Development releases are skipped.
 
 ## Credits
 
