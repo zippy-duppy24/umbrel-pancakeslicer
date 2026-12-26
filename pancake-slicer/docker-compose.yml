@@ -1,0 +1,31 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      # <app-id>_<service>_1
+      APP_HOST: pancake-slicer_server_1
+      APP_PORT: 6868
+
+  server:
+    image: zimengxiong/pancakeslicer:0.6.0@sha256:6e7883ea04ca3a4d5971df59f3038651b4811a9a94dffcfe42c6f85800471b88
+    # umbrelOS creates app data as 1000:1000; the image's own user (65532) could not write to it.
+    user: "1000:1000"
+    restart: on-failure
+    environment:
+      # Slices running at once; further ones are queued.
+      ORCA_WEB_MAX_JOBS: "2"
+      # Which printers may be contacted: lan | off | comma-separated CIDRs / host names.
+      ORCA_WEB_PRINTER_NETWORK: lan
+      # Trust the Umbrel proxy. Without this, PancakeSlicer only accepts IP addresses
+      # and rejects names such as umbrel.local.
+      ORCA_WEB_TRUSTED_PROXIES: ${NETWORK_IP}/16
+      # Size limit of the disposable engine cache.
+      PANCAKE_STAGE_CACHE_MAX_MB: "1024"
+    volumes:
+      - ${APP_DATA_DIR}/data/pancakeslicer:/data
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 8g

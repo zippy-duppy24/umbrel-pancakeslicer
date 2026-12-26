@@ -1,0 +1,53 @@
+manifestVersion: 1
+id: pancake-slicer
+storage:
+  dataRoot: data
+category: files
+name: PancakeSlicer
+version: "0.6.0"
+tagline: Slice 3D prints in your browser
+icon: https://raw.githubusercontent.com/ZimengXiong/PancakeSlicer/623565850e02447997acca0ec30f13316cbbc48c/desktop/icon-256.png
+description: >-
+  PancakeSlicer is a 3D printing slicer with a native web interface, built on the OrcaSlicer engine.
+  It runs on your Umbrel, so every computer and tablet at home shares the same printers, filaments, profiles and projects.
+
+
+  - Imports STL, OBJ, 3MF and STEP
+
+  - Exports G-code, Bambu .gcode.3mf, project .3mf and STL
+
+  - Sends prints directly to Bambu Lab (LAN), Klipper (Moonraker), OctoPrint, PrusaLink, Duet, Flashforge, Elegoo Link and Repetier Server
+
+  - Non-planar slicing for smoother curved surfaces
+
+
+  Automatic printer discovery may not find printers from inside the app's container. If yours is not listed, add it with its IP address.
+
+
+  Non-planar slicing is experimental. Check the G-code preview and supervise the print.
+
+
+  This is an unofficial community package and is not affiliated with the PancakeSlicer developers or Umbrel.
+releaseNotes: ""
+
+developer: Zimeng Xiong
+website: https://pancake.cooking
+dependencies: []
+repo: https://github.com/ZimengXiong/PancakeSlicer
+support: https://github.com/ZimengXiong/PancakeSlicer/issues
+
+port: 6869
+gallery:
+  - https://raw.githubusercontent.com/zippy-duppy24/umbrel-pancakeslicer/main/gallery/1.png
+  - https://raw.githubusercontent.com/zippy-duppy24/umbrel-pancakeslicer/main/gallery/2.png
+  - https://raw.githubusercontent.com/zippy-duppy24/umbrel-pancakeslicer/main/gallery/3.png
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+backupIgnore:
+  - data/pancakeslicer/jobs/stage-cache/*
+
+submitter: Community
+submission: https://github.com/zippy-duppy24/umbrel-pancakeslicer
