@@ -42,7 +42,8 @@ def output(name, value):
 
 
 compose, manifest = COMPOSE.read_text(), MANIFEST.read_text()
-current = re.search(r'^version: "(\d+\.\d+\.\d+)"$', manifest, re.M).group(1)
+# A suffix such as 0.6.0-1 marks a change to the package only.
+current = re.search(r'^version: "(\d+\.\d+\.\d+)(?:-\d+)?"$', manifest, re.M).group(1)
 
 latest = hub("/latest")
 digest = latest["digest"]

@@ -4,9 +4,9 @@ storage:
   dataRoot: data
 category: files
 name: PancakeSlicer
-version: "0.6.0"
+version: "0.6.0-1"
 tagline: Slice 3D prints in your browser
-icon: https://raw.githubusercontent.com/ZimengXiong/PancakeSlicer/623565850e02447997acca0ec30f13316cbbc48c/desktop/icon-256.png
+icon: https://raw.githubusercontent.com/zippy-duppy24/umbrel-pancakeslicer/main/icon.png
 description: >-
   PancakeSlicer is a 3D printing slicer with a native web interface, built on the OrcaSlicer engine.
   It runs on your Umbrel, so every computer and tablet at home shares the same printers, filaments, profiles and projects.
@@ -28,7 +28,7 @@ description: >-
 
 
   This is an unofficial community package and is not affiliated with the PancakeSlicer developers or Umbrel.
-releaseNotes: ""
+releaseNotes: "New app icon without the transparent border. PancakeSlicer itself is unchanged."
 
 developer: Zimeng Xiong
 website: https://pancake.cooking
