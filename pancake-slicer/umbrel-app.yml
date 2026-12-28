@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: files
 name: PancakeSlicer
-version: "0.6.0-1"
+version: "0.6.5"
 tagline: Slice 3D prints in your browser
 icon: https://raw.githubusercontent.com/zippy-duppy24/umbrel-pancakeslicer/main/icon.png
 description: >-
@@ -28,7 +28,7 @@ description: >-
 
 
   This is an unofficial community package and is not affiliated with the PancakeSlicer developers or Umbrel.
-releaseNotes: "New app icon without the transparent border. PancakeSlicer itself is unchanged."
+releaseNotes: "Updates PancakeSlicer to version 0.6.5. See what's new: https://github.com/ZimengXiong/PancakeSlicer/releases/tag/v0.6.5"
 
 developer: Zimeng Xiong
 website: https://pancake.cooking
