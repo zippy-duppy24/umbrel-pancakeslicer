@@ -8,7 +8,7 @@ services:
       APP_PORT: 6868
 
   server:
-    image: zimengxiong/pancakeslicer:0.6.5@sha256:2ba1bc5cb63099d64fe49ab194ddffe376869af9a2d16fddae05b5448dfce99e
+    image: zimengxiong/pancakeslicer:0.6.6@sha256:817e2935d28183775951d4acf8b4cab27d58dbd4ce30a4a03142218486b542b5
     # umbrelOS creates app data as 1000:1000; the image's own user (65532) could not write to it.
     user: "1000:1000"
     restart: on-failure
